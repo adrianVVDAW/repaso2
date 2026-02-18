@@ -21,5 +21,4 @@ utilizado cómo centralizado.
 Por otro lado GitHub es un almacén de repositorios Git, tiene todas las funcionalidades
 que contiene Git y anade otras extras cómo Github Pages, Wiki, Issues, Forums, entre otras. 
 
-Finalmente los repositorios que existen en Github son el público y el privado. EN caso del privado requiere versiones de pago. 
-EL público puede ser creado por cualquier tipo de cuenta.
+Finalmente los repositorios que existen en Github son el público y el privado. EN caso del privado requiere versiones de pago. El público puede ser creado por cualquier tipo de cuenta.
