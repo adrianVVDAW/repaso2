@@ -18,7 +18,6 @@ Git es el sistema de control de versiones desarrollado por Linus Torvards en 200
 También tiene un sistema de concurrencia basado en fusión. De todos modos puede ser
 utilizado cómo centralizado. 
 
-Por otro lado GitHub es un almacén de repositorios Git, tiene todas las funcionalidades
-que contiene Git y anade otras extras cómo Github Pages, Wiki, Issues, Forums, entre otras. 
+Por otro lado GitHub es un almacén de repositorios Git, tiene todas las funcionalidades que contiene Git y anade otras extras cómo Github Pages, Wiki, Issues, Forums, entre otras. 
 
 Finalmente los repositorios que existen en Github son el público y el privado. EN caso del privado requiere versiones de pago. El público puede ser creado por cualquier tipo de cuenta.
